@@ -1,11 +1,23 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_week_8/backend_api_service.dart';
 import 'package:flutter_week_8/fcm_token_card.dart';
 
-class UserInfoScreen extends StatelessWidget {
+class UserInfoScreen extends StatefulWidget {
   final User user;
 
   const UserInfoScreen({Key? key, required this.user}) : super(key: key);
+
+  @override
+  State<UserInfoScreen> createState() => _UserInfoScreenState();
+}
+
+class _UserInfoScreenState extends State<UserInfoScreen> {
+  @override
+  void initState() {
+    super.initState();
+    BackendApiService.syncUserAndDevice(widget.user);
+  }
 
   Future<void> _logout() async {
     await FirebaseAuth.instance.signOut();
@@ -13,6 +25,8 @@ class UserInfoScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final user = widget.user;
+
     return Scaffold(
       appBar: AppBar(
         title: const Text("Dashboard User"),
@@ -59,7 +73,7 @@ class UserInfoScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 16),
-              FcmTokenCard(),
+              const FcmTokenCard(),
               const SizedBox(height: 16),
               SizedBox(
                 width: double.infinity,
