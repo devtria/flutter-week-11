@@ -3,16 +3,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_week_8/backend_api_service.dart';
 import 'package:flutter_week_8/fcm_token_card.dart';
 
-class UserInfoScreen extends StatefulWidget {
-  final User user;
+// class UserInfoScreen extends StatefulWidget {
+//   final User user;
 
-  const UserInfoScreen({Key? key, required this.user}) : super(key: key);
+//   const UserInfoScreen({Key? key, required this.user}) : super(key: key);
 
-  @override
-  State<UserInfoScreen> createState() => _UserInfoScreenState();
-}
+//   @override
+//   State<UserInfoScreen> createState() => _UserInfoScreenState();
+// }
 
-class _UserInfoScreenState extends State<UserInfoScreen> {
+class _DashboardScreenState extends State<DashboardScreen> {
   @override
   void initState() {
     super.initState();

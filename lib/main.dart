@@ -4,6 +4,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_week_8/firebase_options.dart';
 import 'package:flutter_week_8/notification_service.dart';
 import 'package:flutter_week_8/widgets/auth_wrapper.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter_week_8/screen/dashboard_screen.dart';
+
 
 Future<void> _initializeFirebaseSafely() async {
   if (Firebase.apps.isNotEmpty) {
