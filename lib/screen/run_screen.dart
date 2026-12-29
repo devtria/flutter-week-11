@@ -7,7 +7,7 @@ import 'package:geolocator/geolocator.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:flutter_week_8/api/api_service.dart';
 import 'package:flutter_week_8/models/run.dart';
-import 'package:flutter_week_8/screens/run_history_screen.dart';
+import 'package:flutter_week_8/screen/run_history_screen.dart';
 import 'package:flutter_week_8/services/location_service.dart';
 import 'package:flutter_week_8/services/run_tracker.dart';
 import 'package:flutter_week_8/widgets/run_widgets.dart';
